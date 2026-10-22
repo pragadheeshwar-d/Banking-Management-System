@@ -1,0 +1,12 @@
+# Compiled class files
+bin/
+*.class
+
+# Backup files
+*.bak
+test_output.docx
+build_assignment_doc.py
+generate_screenshots.py
+
+# Eclipse metadata
+.metadata/

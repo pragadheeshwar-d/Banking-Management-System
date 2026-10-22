@@ -1,5 +1,5 @@
-# Banking Management System
-**Specification 6 — Object-Oriented Programming (Java) Mini-Project**
+# Banking-Management-System---Java
+**Specification 6 — Banking Management System (Java OOP Mini-Project)**
 
 ---
 
