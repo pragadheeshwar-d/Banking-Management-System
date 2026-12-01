@@ -1,15 +1,16 @@
+
 # 🏦 Banking Management System | Java OOP
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/OOP-Implemented-blue?style=for-the-badge](https://img.shields.io/badge/OOP-Implemented-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Academic-success?style=for-the-badge](https://img.shields.io/badge/Project-Academic-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/OOP-Implemented-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Project-Academic-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" />
+</p>
 
-\<p align="center">
-&#x20; A console-based Banking Management System developed using Java and Object-Oriented Programming principles to manage customers, bank accounts, financial transactions, and loan applications.
-\</p>
+<p align="center">
+  A console-based Banking Management System developed using Java and Object-Oriented Programming principles to manage customers, bank accounts, financial transactions, and loan applications.
+</p>
 
 ---
 
