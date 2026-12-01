@@ -316,22 +316,34 @@ Through this project, the following concepts were practiced:
 - Monthly savings interest calculation.
 - Loan repayment and EMI management.
 - Graphical User Interface using Java Swing or JavaFX.
-
 ## 📄 Assignment Documentation
 
 The complete assignment documentation, including source code, execution screenshots, and repository details, is available in:
 
 **`Java Assignment 2.docx`**
 
+---
+
 ## 👨‍💻 Author
 
-\<p align="center">   \<b>PRAGADHEESHWAR D\</b>\<br/>   B.Tech – Information Technology\<br/>   Karpagam College of Engineering \</p>
+### **PRAGADHEESHWAR D**
 
-\<p align="center">   \<a href="[https://github.com/pragadheeshwar-d](https://github.com/pragadheeshwar-d)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://linkedin.com/in/pragadheeshwar06](https://linkedin.com/in/pragadheeshwar06)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a> \</p>
+B.Tech – Information Technology  
+Karpagam College of Engineering
+
+<p align="center">
+  <a href="https://github.com/pragadheeshwar-d">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/pragadheeshwar06">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you find this project useful, consider giving it a star!\<br/>
-&#x20; \<b>Built with Java | Powered by OOP | Designed for Learning\</b>
-\</p>
+<p align="center">
+  ⭐ If you find this project useful, consider giving it a star!
+  
+  **Built with Java | Powered by OOP | Designed for Learning**
+</p>
