@@ -1,85 +1,131 @@
-# Banking-Management-System---Java
-**Specification 6 — Banking Management System (Java OOP Mini-Project)**
+# 🏦 Banking Management System | Java OOP
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/OOP-Implemented-blue?style=for-the-badge](https://img.shields.io/badge/OOP-Implemented-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Project-Academic-success?style=for-the-badge](https://img.shields.io/badge/Project-Academic-success?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+&#x20; A console-based Banking Management System developed using Java and Object-Oriented Programming principles to manage customers, bank accounts, financial transactions, and loan applications.
+\</p>
 
 ---
 
-## Student Information
-- **Name of the Student:** PRAGADHEESHWAR D
-- **Register Number:** 717825F140
-- **Course Code & Title:** 23CSR306 – JAVA PROGRAMMING
-- **Year / Department / Semester / Section:** II / IT / III / A
-- **Assignment:** II – OOP Mini Project
-- **Specification No. & Title:** 6. Banking Management System
+## 📌 Project Overview
 
----
+The **Banking Management System** is a Java-based console application designed to simulate essential banking operations through an interactive menu-driven interface.
 
-## 1. Problem Statement
-Design and implement a Java console application for a **Banking Management System** that manages customers, accounts, deposits, withdrawals, and loans. The application provides an interactive menu-driven interface enabling customers to create savings and current accounts, deposit and withdraw funds with immediate balance updates and transaction receipts, apply for loans subject to eligibility verification, and inspect account details.
+The application allows users to register customers, create savings and current accounts, deposit and withdraw money, apply for loans, and view account information.
 
----
+It demonstrates practical implementation of **Encapsulation, Inheritance, Abstraction, Polymorphism, Association, and Aggregation** in Java.
 
-## 2. Business Rules Enforced
-1. **Account Types:** Customers can open **Savings Accounts** (with interest rate) or **Current Accounts** (with overdraft limit).
-2. **Withdrawal Verification:** Account balance (including overdraft limit for current accounts) must be validated before allowing any withdrawal.
-3. **Immediate Balance Updates:** All financial transactions (deposit and withdrawal) immediately update the corresponding account balance.
-4. **Loan Eligibility:** Loans can only be approved if eligibility criteria are met — the requested loan amount must be positive and not exceed **3 times the customer's total balance across all accounts**.
-5. **Account-Linked Transactions:** Every transaction is linked to a specific bank account, tracked with a unique transaction ID (`TXN1001`, `TXN1002`, ...), timestamped, and outputs an itemized transaction receipt.
+## 👨‍🎓 Student Information
 
----
+| Details                | Information                      |
+| ---------------------- | -------------------------------- |
+| **Student Name**       | PRAGADHEESHWAR D                 |
+| **Register Number**    | 717825F140                       |
+| **Course Code**        | 23CSR306                         |
+| **Course Title**       | JAVA PROGRAMMING                 |
+| **Year / Department**  | II / Information Technology      |
+| **Semester / Section** | III / A                          |
+| **Assignment**         | Assignment II – OOP Mini Project |
+| **Specification**      | 6 – Banking Management System    |
 
-## 3. Object-Oriented Programming (OOP) Architecture
+## ✨ Key Features
 
-The application is architected adhering to standard OOP design principles:
+| Feature                 | Description                                                |
+| ----------------------- | ---------------------------------------------------------- |
+| 👤 Customer Management  | Register and manage customer information                   |
+| 🏦 Savings Account      | Create savings accounts with configurable interest rates   |
+| 💳 Current Account      | Create current accounts with overdraft facilities          |
+| 💰 Deposit Money        | Deposit funds with automatic balance updates               |
+| 💸 Withdraw Money       | Withdraw funds with balance and overdraft validation       |
+| 🧾 Transaction Receipts | Generate unique transaction IDs and detailed receipts      |
+| 📊 Loan Management      | Evaluate loan eligibility based on total account balance   |
+| 🔍 Account Details      | Display account information using polymorphism             |
+| ⚠️ Exception Handling   | Handle invalid accounts, customers, and insufficient funds |
+| ⏰ Transaction Timestamp | Record the date and time of each transaction               |
 
-### A. Encapsulation
-- All entity attributes (e.g., `customerId`, `name`, `balance`, `interestRate`, `overdraftLimit`) are declared `private` or `protected`.
-- Controlled access is provided through public getters, constructor initialization, and domain methods (`deposit()`, `withdraw()`, `evaluateLoan()`).
+## 🛠️ Technologies Used
 
-### B. Inheritance
-- `BankAccount` serves as the abstract base class, inherited by specialized derived classes `SavingsAccount` and `CurrentAccount`.
-- `Transaction` serves as the abstract base class, inherited by `DepositTransaction` and `WithdrawalTransaction`.
+- **Programming Language:** Java
+- **JDK Version:** 17 or later
+- **IDE:** Eclipse IDE
+- **Concepts:** Object-Oriented Programming
+- **Data Structures:** Java Collections Framework
+- **Exception Handling:** Custom Java Exceptions
+- **Build Tool:** Java Compiler (`javac`)
 
-### C. Aggregation & Association
-- `BankAccount` holds an aggregation relationship with `Customer` (`protected Customer customer`).
-- `Transaction` maintains a reference to `BankAccount` (`protected BankAccount account`).
-- `Loan` associates with `Customer` (`private Customer customer`).
+## 🧠 OOP Concepts Implemented
 
-### D. Polymorphism
-- **Dynamic Method Dispatch:** Abstract method `displayAccountDetails()` declared in `BankAccount` is overridden in `SavingsAccount` (showing interest rate) and `CurrentAccount` (showing overdraft limit).
-- Abstract method `execute()` declared in `Transaction` is overridden polymorphically in `DepositTransaction` and `WithdrawalTransaction`.
+### 1. Encapsulation
 
----
+All important attributes are declared private or protected. Controlled access is provided through constructors, getters, and domain methods.
 
-## 4. Package & Project Structure
+### 2. Inheritance
 
-```
-BankingManagementSystem/
+The abstract `BankAccount` class is extended by:
+
+- `SavingsAccount`
+- `CurrentAccount`
+
+Similarly, `Transaction` is extended by:
+
+- `DepositTransaction`
+- `WithdrawalTransaction`
+
+### 3. Abstraction
+
+Abstract classes define common structures and behaviors for bank accounts and transactions.
+
+### 4. Polymorphism
+
+Method overriding is implemented through:
+
+- `displayAccountDetails()`
+- `execute()`
+
+The appropriate implementation is selected dynamically at runtime.
+
+### 5. Association & Aggregation
+
+- Bank accounts maintain references to customers.
+- Transactions are associated with specific bank accounts.
+- Loans are associated with customers.
+
+## 📂 Project Structure
+
+```text
+Banking-Management-System---Java/
 │
 ├── exception/
-│   ├── AccountNotFoundException.java     # Custom unchecked exception for missing accounts
-│   ├── CustomerNotFoundException.java    # Custom unchecked exception for missing customers
-│   └── InsufficientBalanceException.java  # Custom exception for insufficient funds/overdraft
+│   ├── AccountNotFoundException.java
+│   ├── CustomerNotFoundException.java
+│   └── InsufficientBalanceException.java
 │
 ├── model/
-│   ├── BankAccount.java                  # Abstract base class for accounts
-│   ├── SavingsAccount.java               # Savings account with interest rate
-│   ├── CurrentAccount.java               # Current account with overdraft limit
-│   ├── Customer.java                     # Customer entity model
-│   ├── Transaction.java                  # Abstract base transaction class
-│   ├── DepositTransaction.java           # Concrete deposit execution & receipt
-│   ├── WithdrawalTransaction.java        # Concrete withdrawal execution & receipt
-│   └── Loan.java                         # Loan model & eligibility evaluator
+│   ├── BankAccount.java
+│   ├── SavingsAccount.java
+│   ├── CurrentAccount.java
+│   ├── Customer.java
+│   ├── Transaction.java
+│   ├── DepositTransaction.java
+│   ├── WithdrawalTransaction.java
+│   └── Loan.java
 │
 ├── service/
-│   └── BankingService.java               # Business logic & repository coordinator
+│   └── BankingService.java
 │
 ├── util/
-│   └── ValidationUtil.java               # Static utility methods for input validation
+│   └── ValidationUtil.java
 │
 ├── main/
-│   └── BankingManagementSystem.java      # Application entry point with console menu loop
+│   └── BankingManagementSystem.java
 │
-├── screenshots/                          # Eclipse Console execution output screenshots
+├── screenshots/
 │   ├── figure1_menu.png
 │   ├── figure2_add_customer.png
 │   ├── figure3_open_accounts.png
@@ -91,54 +137,107 @@ BankingManagementSystem/
 │   ├── figure9_exception_handling.png
 │   └── figure10_exit.png
 │
-├── Java Assignment 2.docx               # Completed assignment submission document
-└── README.md                             # Project documentation and run guide
+├── Java Assignment 2.docx
+└── README.md
 ```
 
----
+## ⚙️ Business Rules
 
-## 5. How to Compile and Run
+**1. Account Creation**
+
+- Savings accounts support an interest rate.
+- Current accounts support an overdraft limit.
+
+**2. Withdrawal Validation**
+
+- Withdrawals must be positive.
+- Savings accounts cannot exceed their available balance.
+- Current accounts can use their configured overdraft limit.
+
+**3. Transaction Management**
+
+- Every transaction has a unique ID.
+- Transactions are linked to a specific account.
+- Each transaction records a timestamp.
+- Account balances are updated immediately.
+
+**4. Loan Eligibility**
+
+A loan is approved only when:
+
+```text
+Loan Amount > 0
+
+Loan Amount <= Total Customer Balance × 3
+```
+
+**5. Exception Handling**
+
+- `AccountNotFoundException`
+- `CustomerNotFoundException`
+- `InsufficientBalanceException`
+
+## 🚀 Getting Started
 
 ### Prerequisites
-- Java Development Kit (JDK 17 or later; tested on OpenJDK 21)
-- Windows PowerShell, Command Prompt, or Linux/macOS Terminal
-- Alternatively: Eclipse IDE for Java Developers
 
-### Method 1: Using Command Line (Terminal / PowerShell)
+Make sure you have installed:
 
-1. Open PowerShell or Terminal and navigate to the project root directory:
-   ```powershell
-   cd "c:\Users\praga\OneDrive\Documents\JAVA ASSIGNMENT"
-   ```
+- Java JDK 17 or later
+- Eclipse IDE (optional)
+- Windows PowerShell / Command Prompt or Terminal
 
-2. Compile all Java packages into the `bin` directory:
-   ```powershell
-   javac -d bin exception/*.java util/*.java model/*.java service/*.java main/*.java
-   ```
+Verify your Java installation:
 
-3. Run the application:
-   ```powershell
-   java -cp bin main.BankingManagementSystem
-   ```
-
-### Method 2: Running in Eclipse IDE
-
-1. Launch **Eclipse IDE**.
-2. Select **File > Open Projects from File System...**
-3. Set the directory to this project folder and click **Finish**.
-4. In the Package Explorer, navigate to `src/main/BankingManagementSystem.java` or `main/BankingManagementSystem.java`.
-5. Right-click `BankingManagementSystem.java` > **Run As > Java Application**.
-6. Interact with the application directly within the **Eclipse Console** tab.
-
----
-
-## 6. Menu Options & Interactive Flow
-
-The application presents the following menu:
+```bash
+java -version
+javac -version
 ```
+
+### Method 1: Run Using Command Prompt / PowerShell
+
+**Step 1: Clone the repository**
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Banking-Management-System---Java.git
+```
+
+**Step 2: Navigate to the project directory**
+
+```bash
+cd Banking-Management-System---Java
+```
+
+**Step 3: Compile the Java files**
+
+```bash
+javac -d bin exception/*.java util/*.java model/*.java service/*.java main/*.java
+```
+
+**Step 4: Execute the application**
+
+```bash
+java -cp bin main.BankingManagementSystem
+```
+
+### Method 2: Run Using Eclipse IDE
+
+1. Open Eclipse IDE.
+2. Select **File → Open Projects from File System**.
+3. Select the project directory.
+4. Click **Finish**.
+5. Open `main/BankingManagementSystem.java`.
+6. Right-click the file.
+7. Select **Run As → Java Application**.
+8. Interact with the application through the Eclipse Console.
+
+## 🖥️ Application Menu
+
+```text
 =========================================
-         BANKING MANAGEMENT SYSTEM       
+         BANKING MANAGEMENT SYSTEM
 =========================================
+
 1. Add Customer
 2. Open Account
 3. Deposit Money
@@ -146,61 +245,92 @@ The application presents the following menu:
 5. Apply Loan
 6. Display Account Details
 7. Exit
-Choose an option: 
+
+Choose an option:
 ```
 
-### Sample Interactive Session
+## 🧪 Sample Transaction Receipt
 
-1. **Add Customer (Option 1):**
-   - Customer ID: `C101`
-   - Name: `Pragadheeshwar D`
-   - Email: `pragadh@gmail.com`
-   - Phone: `9876543210`
+```text
+=========================================
+       TRANSACTION RECEIPT (DEPOSIT)
+=========================================
 
-2. **Open Savings Account (Option 2):**
-   - Customer ID: `C101`
-   - Account Number: `SB1001`
-   - Initial Deposit: `5000.0`
-   - Type: `1` (Savings)
-   - Interest Rate: `4.5%`
+Transaction ID : TXN1001
+Transaction    : Deposit
+Account Number : SB1001
+Customer Name  : Pragadheeshwar D
+Amount         : 2500.00
+Timestamp      : 2026-12-01 10:30:45
 
-3. **Open Current Account (Option 2):**
-   - Customer ID: `C101`
-   - Account Number: `CA2001`
-   - Initial Deposit: `10000.0`
-   - Type: `2` (Current)
-   - Overdraft Limit: `2000.0`
+-----------------------------------------
+Previous Balance : 5000.00
+Deposited Amount : 2500.00
+New Balance      : 7500.00
+-----------------------------------------
 
-4. **Deposit Money (Option 3):**
-   - Account Number: `SB1001`, Amount: `2500.0`
-   - Prints `TRANSACTION RECEIPT (DEPOSIT)` with Transaction ID `TXN1001`, new balance `$7500.0`.
+       TRANSACTION SUCCESSFUL
+=========================================
+```
 
-5. **Withdraw Money (Option 4):**
-   - Account Number: `SB1001`, Amount: `1500.0`
-   - Prints `TRANSACTION RECEIPT (WITHDRAWAL)` with Transaction ID `TXN1002`, new balance `$6000.0`.
+*Illustrative sample output.*
 
-6. **Apply Loan (Option 5):**
-   - Customer ID: `C101`, Loan Amount: `15000.0`
-   - Result: `APPROVED` (Total balance across accounts is `$16000.0`; limit is 3x = `$48000.0`).
-   - Customer ID: `C101`, Loan Amount: `100000.0`
-   - Result: `REJECTED` (Exceeds 3x balance limit).
+## 📸 Application Screenshots
 
-7. **Display Account Details (Option 6):**
-   - Shows polymorphic details for both `SB1001` (Savings) and `CA2001` (Current).
+The following screenshots demonstrate the application's execution and functionality.
 
-8. **Exception Handling:**
-   - Withdrawing `$10000.0` from `SB1001`: Triggers `InsufficientBalanceException`.
-   - Accessing non-existent account `SB9999`: Triggers `AccountNotFoundException`.
-   - Invalid menu choice `9`: Handles format gracefully without application termination.
+| Screenshot                       | Description                          |
+| -------------------------------- | ------------------------------------ |
+| `figure1_menu.png`               | Main application menu                |
+| `figure2_add_customer.png`       | Customer registration                |
+| `figure3_open_accounts.png`      | Savings and current account creation |
+| `figure4_deposit_receipt.png`    | Deposit transaction receipt          |
+| `figure5_withdraw_receipt.png`   | Withdrawal transaction receipt       |
+| `figure6_loan_approval.png`      | Successful loan application          |
+| `figure7_loan_rejection.png`     | Rejected loan application            |
+| `figure8_display_account.png`    | Account details                      |
+| `figure9_exception_handling.png` | Exception handling                   |
+| `figure10_exit.png`              | Application exit                     |
+
+## 🎯 Learning Outcomes
+
+Through this project, the following concepts were practiced:
+
+- Designing real-world applications using Java.
+- Applying object-oriented programming principles.
+- Implementing abstract classes and inheritance.
+- Understanding runtime polymorphism.
+- Managing relationships between Java objects.
+- Creating and handling custom exceptions.
+- Validating financial transactions.
+- Organizing Java applications using packages.
+- Building interactive console-based applications.
+
+## 🔮 Future Enhancements
+
+- Database integration using MySQL and JDBC.
+- Secure customer login and authentication.
+- Password-protected banking operations.
+- Persistent transaction history.
+- Monthly savings interest calculation.
+- Loan repayment and EMI management.
+- Graphical User Interface using Java Swing or JavaFX.
+
+## 📄 Assignment Documentation
+
+The complete assignment documentation, including source code, execution screenshots, and repository details, is available in:
+
+**`Java Assignment 2.docx`**
+
+## 👨‍💻 Author
+
+\<p align="center">   \<b>PRAGADHEESHWAR D\</b>\<br/>   B.Tech – Information Technology\<br/>   Karpagam College of Engineering \</p>
+
+\<p align="center">   \<a href="[https://github.com/pragadheeshwar-d](https://github.com/pragadheeshwar-d)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://linkedin.com/in/pragadheeshwar06](https://linkedin.com/in/pragadheeshwar06)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a> \</p>
 
 ---
 
-## 7. Submission Checklist & Status
-- [x] All 8 required classes implemented (`BankAccount`, `SavingsAccount`, `CurrentAccount`, `Customer`, `Transaction`, `DepositTransaction`, `WithdrawalTransaction`, `Loan`).
-- [x] Business Rules 1 to 5 fully enforced.
-- [x] Custom exceptions and input validation implemented.
-- [x] All menu options functional with proper error handling.
-- [x] Transaction receipts and updated balances displayed.
-- [x] Loan eligibility approval and rejection working.
-- [x] Eclipse Console screenshots captured with captions.
-- [x] Word Document (`Java Assignment 2.docx`) formatted with student front sheet, source code, screenshots, and repository links.
+\<p align="center">
+&#x20; ⭐ If you find this project useful, consider giving it a star!\<br/>
+&#x20; \<b>Built with Java | Powered by OOP | Designed for Learning\</b>
+\</p>
